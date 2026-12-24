@@ -21,7 +21,7 @@ export default function AuthForm({ mode, redirect }) {
   const signIn = async (path, body) => {
     setLoading(true);
     try {
-      setUser(await api(path, 'POST', body));
+      await setUser(await api(path, 'POST', body));
       router.replace(nextPage);
     } catch (err) {
       toast.error(err.message);

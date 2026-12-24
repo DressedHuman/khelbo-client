@@ -11,7 +11,8 @@ export function useAuth() {
   const queryClient = useQueryClient();
   const { data: user, isPending, error } = useQuery({ queryKey: ['me'], queryFn: getMe });
 
-  const setUser = (newUser) => {
+  const setUser = async (newUser) => {
+    await queryClient.cancelQueries({ queryKey: ['me'] }); // a late reply must not undo the login
     queryClient.setQueryData(['me'], newUser);
     // Do not show the last user's data.
     queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== 'me' });
