@@ -19,14 +19,14 @@ The password is `Khelbo123` for all three.
 ## Features
 
 - Search, filter, sort and pagination, all done on the server
-- Hourly booking with Stripe checkout (test mode)
+- Hourly booking with SSLCommerz checkout (sandbox)
 - A dashboard, menu and stats for each role
 - Email and Google login, then back to the page you wanted
 - Loading, empty and error states, and a mobile layout
 
 ## Tech stack
 
-Next.js, Tailwind CSS, TanStack Query. The server uses Express, MongoDB and Stripe.
+Next.js, Tailwind CSS, TanStack Query. The server uses Express, MongoDB and SSLCommerz.
 
 ## Where the token is stored
 

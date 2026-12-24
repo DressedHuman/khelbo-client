@@ -7,7 +7,7 @@ import { api } from '@/lib/api';
 import { formatDate, formatHour, formatMoney } from '@/lib/format';
 import { Loading, ErrorMessage } from '@/components/States';
 
-export default function PaymentSuccessPage({ searchParams }) {
+export default function PaymentResultPage({ searchParams }) {
   const { bookingId } = use(searchParams);
   const {
     data: booking,
