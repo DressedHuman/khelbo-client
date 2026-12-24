@@ -2,9 +2,9 @@
 
 Players in Bangladesh often book a turf by phone, and two teams can end up with the same hour. Khelbo shows the free hours, takes payment online and never sells one slot twice.
 
-- Live site: ADD_LINK
-- Live server: ADD_LINK
-- Server repo: ADD_LINK
+- Live site: https://khelbo-client.vercel.app
+- Live server: https://khelbo-server.vercel.app
+- Server repo: https://github.com/DressedHuman/khelbo-server
 
 ## Roles and test logins
 
